@@ -1,0 +1,15 @@
+{
+  "name": "nichecatcher",
+  "description": "NicheCatcher for Claude: track accounts and keywords across social and news.",
+  "owner": {
+    "name": "NicheCatcher",
+    "email": "contact@clipping.capital"
+  },
+  "plugins": [
+    {
+      "name": "nichecatcher",
+      "source": "./",
+      "description": "Track accounts and keywords across social and news, and ask Claude what is breaking out."
+    }
+  ]
+}

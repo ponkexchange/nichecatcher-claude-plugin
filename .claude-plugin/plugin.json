@@ -1,0 +1,16 @@
+{
+  "name": "nichecatcher",
+  "displayName": "NicheCatcher",
+  "version": "1.0.0",
+  "description": "Track any account or keyword across X, TikTok, Instagram, YouTube, Bluesky and 6,000+ news outlets, and ask Claude what is breaking out before it trends.",
+  "author": { "name": "NicheCatcher", "email": "contact@clipping.capital", "url": "https://nichecatcher.ai" },
+  "homepage": "https://nichecatcher.ai",
+  "repository": "https://github.com/ponkexchange/nichecatcher-claude-plugin",
+  "license": "MIT",
+  "keywords": ["social listening", "monitoring", "news", "trends", "x", "tiktok", "youtube", "bluesky"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://nichecatcher.ai/app/mcp",
+  "supportUrl": "mailto:contact@clipping.capital",
+  "privacyPolicyUrl": "https://nichecatcher.ai/privacy",
+  "termsOfServiceUrl": "https://nichecatcher.ai/terms"
+}

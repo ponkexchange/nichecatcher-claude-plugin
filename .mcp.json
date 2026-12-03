@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nichecatcher": {
+      "type": "http",
+      "url": "https://api.nichecatcher.ai/mcp"
+    }
+  }
+}
