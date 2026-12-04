@@ -2,7 +2,9 @@
 
 Track any account or keyword across X, TikTok, Instagram, YouTube, Bluesky, podcasts, blogs and 6,000+ news outlets, then ask Claude what is breaking out before it trends.
 
-This plugin connects Claude to the NicheCatcher MCP server at `https://api.nichecatcher.ai/mcp`. You sign in to your NicheCatcher account the first time Claude uses it.
+This plugin connects Claude to the NicheCatcher MCP server at `https://api.nichecatcher.ai/mcp`. You sign in to your NicheCatcher account the first time Claude uses it. A paid plan or the 3-day free trial is required.
+
+Full documentation, including every tool: https://nichecatcher.ai/docs/mcp
 
 ## Install (Claude Code)
 
@@ -27,7 +29,8 @@ Settings, Connectors, Add custom connector. Name: NicheCatcher. URL: `https://ap
 ## Links
 
 - Website: https://nichecatcher.ai
-- Setup guide: https://nichecatcher.ai/app/mcp
+- Documentation: https://nichecatcher.ai/docs/mcp
+- Setup in the app: https://nichecatcher.ai/app/mcp
 - Privacy: https://nichecatcher.ai/privacy
 - Terms: https://nichecatcher.ai/terms
 - Support: contact@clipping.capital
